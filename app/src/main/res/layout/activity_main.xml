@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DTM Sertifikat Ball Hisoblagich"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Abituriyent F.I.Sh. (ixtiyoriy)"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSelectCertificate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sertifikat rasmini yuklash (OCR)" />
+
+        <TextView
+            android:id="@+id/tvCertStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sertifikat rasmi tanlanmagan"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <ImageView
+            android:id="@+id/ivCertificatePreview"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:scaleType="centerCrop"
+            android:background="#EEEEEE"
+            android:contentDescription="Sertifikat rasmi"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etBlock1Score"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="1-blok test balli (0 - 93)"
+            android:inputType="numberDecimal" />
+
+        <CheckBox
+            android:id="@+id/cbCertBlock1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1-blok uchun sertifikat bor" />
+
+        <EditText
+            android:id="@+id/etCert1Percent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="1-blok sertifikat foizi (%)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etBlock2Score"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="2-blok test balli (0 - 63)"
+            android:inputType="numberDecimal" />
+
+        <CheckBox
+            android:id="@+id/cbCertBlock2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2-blok uchun sertifikat bor" />
+
+        <EditText
+            android:id="@+id/etCert2Percent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="2-blok sertifikat foizi (%)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etMandatoryScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Majburiy fanlar balli (0 - 33)"
+            android:inputType="numberDecimal" />
+
+        <CheckBox
+            android:id="@+id/cbCertMandatory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Majburiy fan uchun sertifikat bor (33.0)"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hisoblash va ro‘yxatga qo‘shish" />
+
+        <Button
+            android:id="@+id/btnExportExcel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Excel (.xlsx) faylga eksport qilish"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:id="@+id/tvBreakdown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:paddingTop="12dp" />
+
+        <TextView
+            android:id="@+id/tvTotalScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvRecordsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:paddingTop="12dp"
+            android:text="Yig‘ilgan natijalar: 0 ta" />
+    </LinearLayout>
+</ScrollView>
